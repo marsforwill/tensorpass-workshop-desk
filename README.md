@@ -84,4 +84,4 @@ npm run build
 - 审批规则把两个写工具固定为 `ask`，把两个只读工具设为 `allow`。
 - 数据放在进程内存里，重启后回到三个示例工坊。这适合演示，不适合多人长期使用。
 - 没有做登录。Origin 检查能挡住别的网站替访客点确认，但不能区分同一浏览器里的不同人。
-- 没有向上游 `tensorpass/aiconnect` 提 PR，也没有发布这个项目。
+- 没有向上游 `tensorpass/aiconnect` 提 PR。
