@@ -1,0 +1,30 @@
+{
+  "name": "tensorpass-workshop-desk",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "A community workshop desk: a React chat on AI Connect, with an MCP server whose writes wait for the visitor to confirm.",
+  "scripts": {
+    "dev": "vite --port 4610 --strictPort",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview --port 4610 --strictPort",
+    "typecheck": "tsc --noEmit",
+    "test": "node --test \"tests/**/*.test.ts\""
+  },
+  "dependencies": {
+    "@tensorpass/aiconnect": "^0.1.27",
+    "@tensorpass/aiconnect-react": "^0.1.27",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  },
+  "devDependencies": {
+    "@modelcontextprotocol/sdk": "^1.32.3",
+    "@types/node": "^24.19.5",
+    "@types/react": "^19.3.4",
+    "@types/react-dom": "^19.3.0",
+    "@vitejs/plugin-react": "^6.4.0",
+    "typescript": "^7.1.2",
+    "vite": "^8.4.6",
+    "zod": "^4.6.7"
+  }
+}
